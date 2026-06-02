@@ -836,7 +836,7 @@ function resizeCanvas() {
 resizeCanvas();
 window.addEventListener('resize', resizeCanvas);
 
-function launchConfetti(amount = 300 x, y) {
+function launchConfetti(amount = 300, x, y) {
   const colors = ['#E62429','#003DA5','#FFD700','#ffffff','#00cfff','#ff69b4','#7fff00'];
   const cx = x !== undefined ? x : cCanvas.width / 2;
   const cy = y !== undefined ? y : cCanvas.height * .4;
